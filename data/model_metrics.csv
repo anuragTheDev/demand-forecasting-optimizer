@@ -1,0 +1,6 @@
+Category,Baseline_MAPE_Pct,Prophet_MAPE_Pct,Baseline_MAE,Prophet_MAE
+Clothing,35.47,29.97,724.4,622.5
+Electronics,23.44,23.6,676.9,679.4
+Furniture,26.67,26.48,638.3,681.8
+Groceries,19.73,19.54,516.9,534.1
+Toys,24.11,18.99,542.4,460.7

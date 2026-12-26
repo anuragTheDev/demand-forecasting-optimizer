@@ -1,0 +1,6 @@
+Category,Current_Stock,Avg_Daily_Demand,Days_of_Supply,Forecast_7D_Demand,Forecast_28D_Demand,Status,Recommended_7D_Reorder_Qty,Avg_Unit_Price,Est_Revenue_Protected,Prophet_MAPE_Pct
+Clothing,3146,2508.2,1.3,16986,70229,Reorder Now,20154,52.77,1063526.58,29.97
+Groceries,4873,2664.5,1.8,18457,74606,Reorder Now,19736,57.12,1127320.32,19.54
+Furniture,5533,2902.7,1.9,19125,81275,Reorder Now,20186,59.11,1193194.46,26.48
+Toys,6371,2717.8,2.3,20907,76098,Healthy,20679,49.29,1019267.91,18.99
+Electronics,6553,2721.8,2.4,18907,76211,Healthy,18620,50.22,935096.4,23.6
